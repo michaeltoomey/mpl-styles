@@ -1,0 +1,173 @@
+# Custom Matplotlib Style Sheet
+# Save this file and use with: plt.style.use('path/to/custom_style.mplstyle')
+
+# =============================================================================
+# FIGURE
+# =============================================================================
+figure.figsize: 8, 6
+figure.dpi: 100
+figure.facecolor: white
+figure.edgecolor: white
+figure.autolayout: False
+
+# =============================================================================
+# FONT
+# =============================================================================
+font.family: sans-serif
+font.sans-serif: Arial, DejaVu Sans, Helvetica, sans-serif
+font.size: 12
+font.weight: normal
+
+# =============================================================================
+# AXES
+# =============================================================================
+axes.facecolor: white
+axes.edgecolor: 0.2
+axes.linewidth: 1.0
+axes.grid: True 
+axes.titlesize: 14
+axes.titleweight: bold
+axes.titlepad: 12
+axes.labelsize: 12
+axes.labelweight: bold 
+axes.labelpad: 8
+axes.labelcolor: 0.1
+axes.axisbelow: True
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: True
+axes.spines.bottom: True
+
+# =============================================================================
+# COLOR CYCLE
+# =============================================================================
+# axes.prop_cycle: cycler('color', ['88ccee', '44aa99', '117733', '999933', 'ddcc77', 'cc6677', '882255', 'aa4499', '332288', 'dddddd', '000000'])
+# axes.prop_cycle: cycler('color', ['2A8C4B', '88CCEE', 'F9405F', '44aa99', 'B1B16D', 'ddcc77', 'cc6677', 'aa4499', '332288', 'EFEFEF', '000000'])
+# axes.prop_cycle: cycler('color', ['009e73', '0072b2', 'D46D1C', '56b4e9', 'f0e442', 'e69f00', 'cc79a7'])
+
+# Default (10)
+# axes.prop_cycle: cycler('color', ['1f77b4', 'ff7f0e', '2ca02c', 'd62728', '9467bd', '8c564b', 'e377c2', '7f7f7f', 'bcbd22', '17becf'])
+
+# Vibrant (6): teal, blue, magenta, cyan, orange, red
+axes.prop_cycle: cycler('color', ['009988', '0077bb', 'ee3377', '33bbee', 'ee7733', 'cc3311'])
+
+# Light (8): mint, light blue, pink, light cyan, orange, light yellow, olive, pear
+# axes.prop_cycle: cycler('color', ['44bb99', '77aadd', 'ffaabb', '99ddff', 'ee8866', 'eedd88', 'aaaa00', 'bbcc33'])
+
+# Muted (36): teal, wine, cyan, green, purple, cyan
+# axes.prop_cycle: cycler('color', ['44aa99', '882255', '88ccee', '117733', 'aa4499', '88ccee'])
+
+# High-contras (3)t: blue, yellow, red
+# axes.prop_cycle: cycler('color', ['ddaa33', 'bb5566', '004488'])
+
+# Bright (6): green, blue, purple, cyan, red, yellow
+# axes.prop_cycle: cycler('color', ['228833', '4477aa', 'aa3377', '66ccee', 'ee6677', 'ccbb44'])
+
+# =============================================================================
+# GRID
+# =============================================================================
+grid.color: 0.85
+grid.linestyle: -
+grid.linewidth: 0.5
+grid.alpha: 0.8
+
+# =============================================================================
+# TICKS
+# =============================================================================
+xtick.direction: out
+xtick.major.size: 5
+xtick.major.width: 1.0
+xtick.minor.size: 3
+xtick.minor.width: 0.5
+xtick.minor.visible: False
+xtick.labelsize: 12
+xtick.color: 0.2
+
+ytick.direction: out
+ytick.major.size: 5
+ytick.major.width: 1.0
+ytick.minor.size: 3
+ytick.minor.width: 0.5
+ytick.minor.visible: False
+ytick.labelsize: 12
+ytick.color: 0.2
+
+# =============================================================================
+# LEGEND
+# =============================================================================
+legend.frameon: False
+legend.fontsize: 12
+legend.loc: best
+legend.fancybox: False
+legend.edgecolor: 0.8
+legend.framealpha: 0.9
+
+# =============================================================================
+# LINES
+# =============================================================================
+lines.linewidth: 1.5
+lines.linestyle: -
+lines.marker: None
+lines.markersize: 6
+lines.markeredgewidth: 1.0
+
+# =============================================================================
+# SCATTER
+# =============================================================================
+scatter.marker: o
+scatter.edgecolors: face
+
+# =============================================================================
+# PATCHES (bars, histograms, etc.)
+# =============================================================================
+patch.linewidth: 0.5
+patch.facecolor: 1f77b4
+patch.edgecolor: white
+patch.force_edgecolor: True
+
+# =============================================================================
+# BOXPLOT
+# =============================================================================
+boxplot.boxprops.color: 0.3
+boxplot.boxprops.linewidth: 1.0
+boxplot.whiskerprops.color: 0.3
+boxplot.whiskerprops.linewidth: 1.0
+boxplot.capprops.color: 0.3
+boxplot.capprops.linewidth: 0
+boxplot.medianprops.color: d62728
+boxplot.medianprops.linewidth: 1.5
+boxplot.flierprops.marker: o
+boxplot.flierprops.markersize: 5
+boxplot.flierprops.markerfacecolor: 009e73 
+boxplot.flierprops.markeredgecolor: 009e73
+
+# =============================================================================
+# ERRORBAR
+# =============================================================================
+errorbar.capsize: 0
+
+# =============================================================================
+# HISTOGRAM
+# =============================================================================
+hist.bins: auto
+
+# =============================================================================
+# IMAGE
+# =============================================================================
+image.cmap: BuGn
+
+# =============================================================================
+# SAVING FIGURES
+# =============================================================================
+savefig.dpi: 300
+savefig.facecolor: white
+savefig.edgecolor: white
+savefig.format: png
+savefig.bbox: tight
+savefig.pad_inches: 0.1
+savefig.transparent: False
+
+# =============================================================================
+# TEXT
+# =============================================================================
+mathtext.fontset: cm
